@@ -1,0 +1,22 @@
+
+.container{
+      background-color: blueviolet;
+    display: flex;/* ativa o fexbox*/
+    height: 500px;
+    flex-direction: row;
+    gap: 20px; /* gap é o espaçamento entre itens no display flex*/
+justify-content:space-evenly;/* alinhamneto horizotal ods itens*/
+/* justify content: variações
+center= alinhamento centralizado no eixo principal
+flex-end alinhamento no final do eixo principal
+flex-start= alinhamento no começo do eixo principal */
+/*space-between= alinhamento e espaçamento entre os itens */ 
+/*space-around= alinhamentoo e epaçamento ao redor dos itens */
+/*space-evenly= espaçamento */
+align-items:stretch;/* alinhamento centralizado do eixo tranversal */
+
+}
+.item{
+    border: 1px solid black;
+   padding: 30px;
+}
